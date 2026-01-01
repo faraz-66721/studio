@@ -5,7 +5,10 @@ const MessageCard = () => {
     <div className="w-full max-w-lg md:max-w-2xl animate-fade-in [animation-delay:1s] [animation-fill-mode:backwards]">
       <Card className="bg-white/10 dark:bg-black/20 backdrop-blur-sm border-primary/20 shadow-lg shadow-primary/10">
         <CardContent className="p-6 md:p-8">
-          <p className="font-body text-base md:text-lg text-foreground/90 text-center leading-relaxed">
+          <p
+            className="font-body text-base md:text-lg text-center leading-relaxed"
+            style={{ color: '#3d2b1f' }}
+          >
             Fatima,
             <br />
             Aap mein woh baat hai jo lafzon mein poori tarah bayan karna mushkil
