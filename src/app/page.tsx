@@ -8,6 +8,7 @@ import MessageCard from '@/components/message-card';
 import SparklesOverlay from '@/components/sparkles-overlay';
 import TeddyBears from '@/components/teddy-bears';
 import Fireworks from '@/components/fireworks';
+import { motion } from 'framer-motion';
 
 const phrases = [
   '🎉 Happy New Year 2026 🎉',
@@ -41,9 +42,14 @@ export default function Home() {
         <MessageCard />
       </div>
 
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 z-20 w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <motion.div
+        className="absolute bottom-0 left-1/2 -translate-x-1/2 z-20 w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg"
+        initial={{ opacity: 0, y: 50 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1, delay: 1.5 }}
+      >
         <TeddyBears triggerWave={textChangeTrigger} />
-      </div>
+      </motion.div>
     </main>
   );
 }
