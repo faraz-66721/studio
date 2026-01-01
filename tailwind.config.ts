@@ -122,6 +122,16 @@ export default {
             '75%': { transform: 'rotate(15deg)' },
             '100%': { transform: 'rotate(0deg)' },
         },
+        'firework-fly': {
+          '0%': {
+            transform: 'translateY(100vh)',
+            opacity: 1
+          },
+          '100%': {
+            transform: 'translateY(-10vh)',
+            opacity: 0
+          }
+        },
         firework: {
           '0%': { transform: 'scale(1)', opacity: '1' },
           '100%': { transform: 'scale(20)', opacity: '0' },
@@ -136,6 +146,7 @@ export default {
         float: 'float linear infinite',
         blink: 'blink 5s infinite',
         wave: 'wave 0.8s ease-in-out',
+        'firework-fly': 'firework-fly ease-out infinite',
         firework: 'firework 1.5s ease-out forwards',
       },
     },
