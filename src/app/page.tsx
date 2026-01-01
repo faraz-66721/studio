@@ -41,7 +41,7 @@ export default function Home() {
         <MessageCard />
       </div>
 
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 z-20 w-full max-w-xs md:max-w-sm lg:max-w-md">
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 z-20 w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg">
         <TeddyBears triggerWave={textChangeTrigger} />
       </div>
     </main>

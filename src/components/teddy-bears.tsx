@@ -74,9 +74,9 @@ const TeddyBears = ({ triggerWave }: TeddyBearProps) => {
   }, [triggerWave]);
 
   return (
-    <div className="relative w-full h-32 md:h-40 flex justify-center items-end">
-        <TeddyBearSVG isWaving={false} className="w-24 h-24 md:w-32 md:h-32 -mr-8 transform -rotate-12"/>
-        <TeddyBearSVG isWaving={isWaving} className="w-24 h-24 md:w-32 md:h-32 transform rotate-12"/>
+    <div className="relative w-full h-28 sm:h-32 md:h-40 flex justify-center items-end">
+        <TeddyBearSVG isWaving={false} className="w-20 h-20 sm:w-24 sm:h-24 md:w-32 md:h-32 -mr-6 sm:-mr-8 transform -rotate-12"/>
+        <TeddyBearSVG isWaving={isWaving} className="w-20 h-20 sm:w-24 sm:h-24 md:w-32 md:h-32 transform rotate-12"/>
     </div>
   );
 };

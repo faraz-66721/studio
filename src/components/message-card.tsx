@@ -2,11 +2,11 @@ import { Card, CardContent } from '@/components/ui/card';
 
 const MessageCard = () => {
   return (
-    <div className="w-full max-w-lg md:max-w-2xl animate-fade-in [animation-delay:1s] [animation-fill-mode:backwards]">
+    <div className="w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-2xl animate-fade-in [animation-delay:1s] [animation-fill-mode:backwards]">
       <Card className="bg-white/10 dark:bg-black/20 backdrop-blur-sm border-primary/20 shadow-lg shadow-primary/10">
-        <CardContent className="p-6 md:p-8">
+        <CardContent className="p-4 sm:p-6 md:p-8">
           <p
-            className="font-body text-base md:text-lg text-center leading-relaxed"
+            className="font-body text-sm sm:text-base md:text-lg text-center leading-relaxed"
             style={{ color: '#3d2b1f' }}
           >
             Fatima,
