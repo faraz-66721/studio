@@ -10,8 +10,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['Alegreya', 'serif'],
+        headline: ['Belleza', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
@@ -88,10 +88,55 @@ export default {
             height: '0',
           },
         },
+        'gradient-pan': {
+          '0%': { backgroundPosition: '0% 50%' },
+          '50%': { backgroundPosition: '100% 50%' },
+          '100%': { backgroundPosition: '0% 50%' },
+        },
+        'text-glow': {
+          '0%, 100%': {
+            textShadow:
+              '0 0 5px hsl(var(--primary-foreground)), 0 0 10px hsl(var(--primary-foreground)), 0 0 20px hsl(var(--primary)), 0 0 30px hsl(var(--primary))',
+          },
+          '50%': {
+            textShadow:
+              '0 0 10px hsl(var(--primary-foreground)), 0 0 20px hsl(var(--primary-foreground)), 0 0 30px hsl(var(--accent)), 0 0 40px hsl(var(--accent))',
+          },
+        },
+        'fade-in': {
+          from: { opacity: '0', transform: 'translateY(20px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
+        float: {
+          '0%': { transform: 'translateY(0)', opacity: '1' },
+          '100%': { transform: 'translateY(-100vh)', opacity: '0' },
+        },
+        blink: {
+          '0%, 48%, 52%, 100%': { transform: 'scaleY(1)' },
+          '50%': { transform: 'scaleY(0.1)' },
+        },
+        wave: {
+            '0%': { transform: 'rotate(0deg)' },
+            '25%': { transform: 'rotate(25deg)' },
+            '50%': { transform: 'rotate(-20deg)' },
+            '75%': { transform: 'rotate(15deg)' },
+            '100%': { transform: 'rotate(0deg)' },
+        },
+        firework: {
+          '0%': { transform: 'scale(1)', opacity: '1' },
+          '100%': { transform: 'scale(20)', opacity: '0' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
+        'gradient-pan': 'gradient-pan 15s ease infinite',
+        'text-glow': 'text-glow 4s ease-in-out infinite',
+        'fade-in': 'fade-in 1s ease-out forwards',
+        float: 'float linear infinite',
+        blink: 'blink 5s infinite',
+        wave: 'wave 0.8s ease-in-out',
+        firework: 'firework 1.5s ease-out forwards',
       },
     },
   },
